@@ -1,0 +1,30 @@
+{
+  "ntfy_topic": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+
+  "interval_minutes": 10,
+  "heartbeat_hours": 24,
+  "fail_alert_after": 3,
+
+  "queries": ["aire acondicionado portatil", "aire portatil"],
+  "include_words": ["portatil"],
+  "exclude_words": ["enfriador", "evaporativo", "mini", "usb", "auto", "led", "ventilador", "repuesto", "manguera", "ducto", "kit"],
+  "min_btu": 6000,
+  "max_price_pen": 0,
+
+  "sources": [
+    {"name": "Promart",   "type": "vtex", "base": "https://www.promart.pe"},
+    {"name": "Oechsle",   "type": "vtex", "base": "https://www.oechsle.pe"},
+    {"name": "Plaza Vea", "type": "vtex", "base": "https://www.plazavea.com.pe"},
+    {"name": "Sodimac",   "type": "html", "base": "https://www.sodimac.com.pe",
+     "url": "https://www.sodimac.com.pe/sodimac-pe/category/cat4299007/aires-acondicionados-portatiles",
+     "link_regex": "/product/\\d+"},
+    {"name": "Mercado Libre", "type": "html", "base": "https://listado.mercadolibre.com.pe",
+     "url": "https://listado.mercadolibre.com.pe/aire-acondicionado-portatil",
+     "link_regex": "MPE-?\\d+"},
+    {"name": "Falabella", "type": "html", "base": "https://www.falabella.com.pe",
+     "url": "https://www.falabella.com.pe/falabella-pe/search?Ntt=aire+acondicionado+portatil",
+     "link_regex": "/product/\\d+"}
+  ]
+}
